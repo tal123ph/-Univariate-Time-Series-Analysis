@@ -158,7 +158,7 @@ Because the series has a **trend but no seasonality**, **Double Exponential Smoo
 
 To confirm the visual analysis, the monthly log price was decomposed and an **Augmented Dickey-Fuller (ADF)** test was applied.
 
-![Seasonal Decomposition](03_seasonal_decomposition.png)
+![Seasonal Decomposition](download%20(1).png)
 
 | Test | Result | Meaning |
 |---|---|---|
@@ -275,7 +275,7 @@ Here the model is updated day by day with the same α and β, and the error is m
 | 3 years | 756 | 25.77 |
 | 5 years | 1260 | 37.55 |
 
-![MAPE by Horizon](05_mape_by_horizon.png)
+![MAPE by Horizon](download.png)
 
 The model is **very accurate for short-term forecasts** (under 1% for the next day), and the error grows steadily the further ahead it predicts.
 
@@ -356,8 +356,8 @@ The notebook keeps the original work and adds a **"Solution: Corrections and Mis
  ┣ 🖼 preview (3).webp                                       # Train, test and forecast
  ┣ 🖼 preview (4).webp                                       # Raw vs log price forecast
  ┣ 🖼 01_sp500_time_series.png                               # S&P 500 time series
- ┣ 🖼 03_seasonal_decomposition.png                          # Trend and seasonality check
- ┣ 🖼 05_mape_by_horizon.png                                 # Error by forecast horizon
+ ┣ 🖼 download (1).png                                       # Trend and seasonality check
+ ┣ 🖼 download.png                                           # Error by forecast horizon
  ┣ 📄 requirements.txt
  ┗ 📄 README.md
 ```
