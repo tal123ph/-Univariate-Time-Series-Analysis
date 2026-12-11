@@ -143,7 +143,7 @@ df.columns = ["SP500"]
 
 ### 3. Exploratory Data Analysis
 
-![S&P 500 Time Series](01_sp500_time_series.png)
+![S&P 500 Time Series](download%20(2).png)
 
 | Component | What the Graph Shows | Interpretation |
 |---|---|---|
