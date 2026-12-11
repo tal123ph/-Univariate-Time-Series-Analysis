@@ -98,7 +98,7 @@ The mean is much larger than the median, which shows the data is **strongly righ
 
 Historical daily prices of the S&P 500 (`^GSPC`) on Yahoo Finance. The latest close of **7,046.57** on 10 Dec 2026 is the same value as the last row of the dataset in this project.
 
-![Yahoo Finance S&P 500 Historical Data](images/00_yahoo_finance_data.png)
+![Yahoo Finance S&P 500 Historical Data](preview.webp)
 
 ---
 
@@ -143,7 +143,7 @@ df.columns = ["SP500"]
 
 ### 3. Exploratory Data Analysis
 
-![S&P 500 Time Series](images/01_sp500_time_series.png)
+![S&P 500 Time Series](01_sp500_time_series.png)
 
 | Component | What the Graph Shows | Interpretation |
 |---|---|---|
@@ -158,7 +158,7 @@ Because the series has a **trend but no seasonality**, **Double Exponential Smoo
 
 To confirm the visual analysis, the monthly log price was decomposed and an **Augmented Dickey-Fuller (ADF)** test was applied.
 
-![Seasonal Decomposition](images/03_seasonal_decomposition.png)
+![Seasonal Decomposition](03_seasonal_decomposition.png)
 
 | Test | Result | Meaning |
 |---|---|---|
@@ -241,9 +241,9 @@ forecast = fit.forecast(len(y_test))
 | RMSE | 2,490.63 |
 | **MAPE** | **45.44%** |
 
-![Actual vs Forecast](images/02_actual_vs_forecast.png)
+![Actual vs Forecast](preview%20(2).webp)
 
-![Train, Test and Forecast](images/04_train_test_forecast.png)
+![Train, Test and Forecast](preview%20(3).webp)
 
 The forecast is almost a flat line because β = 0. The trend learned from 1950 (0.08 points per day) is never updated, so the forecast only reaches **≈ 1,677** in December 2026, while the actual value is **≈ 7,047**.
 
@@ -275,7 +275,7 @@ Here the model is updated day by day with the same α and β, and the error is m
 | 3 years | 756 | 25.77 |
 | 5 years | 1260 | 37.55 |
 
-![MAPE by Horizon](images/05_mape_by_horizon.png)
+![MAPE by Horizon](05_mape_by_horizon.png)
 
 The model is **very accurate for short-term forecasts** (under 1% for the next day), and the error grows steadily the further ahead it predicts.
 
@@ -288,7 +288,7 @@ The S&P 500 grows in **percentages** (an exponential curve), but Holt's additive
 | Raw price | 45.44% |
 | **Log price** | **22.01%** |
 
-![Raw vs Log Forecast](images/06_raw_vs_log_forecast.png)
+![Raw vs Log Forecast](preview%20(4).webp)
 
 The log transformation **cuts the long-term error by more than half**.
 
@@ -305,7 +305,7 @@ The final model is trained on the full dataset (1950 – 10 Dec 2026) and foreca
 | 2027-01-20 | 7,108.63 |
 | 2027-01-21 | 7,110.22 |
 
-![Next 30 Days](images/07_next_30_days.png)
+![Next 30 Days](preview%20(1).webp)
 
 > ⚠️ This forecast is for academic purposes only and is **not financial advice**.
 
@@ -347,19 +347,17 @@ The notebook keeps the original work and adds a **"Solution: Corrections and Mis
 ## 📁 Project Structure
 
 ```
-📦 sp500-time-series-forecasting
+📦 -Univariate-Time-Series-Analysis
  ┣ 📓 Final_Year_Project_Data_Analysis_with_solution.ipynb   # Main notebook
- ┣ 📄 SP500_50000.csv                                        # Data (created by the notebook)
- ┣ 📄 SP500_50000.xlsx                                       # Data (created by the notebook)
- ┣ 📂 images                                                 # Charts used in this README
- ┃ ┣ 00_yahoo_finance_data.png
- ┃ ┣ 01_sp500_time_series.png
- ┃ ┣ 02_actual_vs_forecast.png
- ┃ ┣ 03_seasonal_decomposition.png
- ┃ ┣ 04_train_test_forecast.png
- ┃ ┣ 05_mape_by_horizon.png
- ┃ ┣ 06_raw_vs_log_forecast.png
- ┃ ┗ 07_next_30_days.png
+ ┣ 📄 SP500_50000.csv                                        # Dataset
+ ┣ 🖼 preview.webp                                           # Yahoo Finance data screenshot
+ ┣ 🖼 preview (1).webp                                       # Next 30 business days forecast
+ ┣ 🖼 preview (2).webp                                       # Actual vs forecast
+ ┣ 🖼 preview (3).webp                                       # Train, test and forecast
+ ┣ 🖼 preview (4).webp                                       # Raw vs log price forecast
+ ┣ 🖼 01_sp500_time_series.png                               # S&P 500 time series
+ ┣ 🖼 03_seasonal_decomposition.png                          # Trend and seasonality check
+ ┣ 🖼 05_mape_by_horizon.png                                 # Error by forecast horizon
  ┣ 📄 requirements.txt
  ┗ 📄 README.md
 ```
@@ -371,8 +369,8 @@ The notebook keeps the original work and adds a **"Solution: Corrections and Mis
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/tal123ph/sp500-time-series-forecasting.git
-cd sp500-time-series-forecasting
+git clone https://github.com/tal123ph/-Univariate-Time-Series-Analysis.git
+cd -- -Univariate-Time-Series-Analysis
 ```
 
 ### 2. Install the requirements
